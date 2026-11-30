@@ -1,9 +1,14 @@
 #EXTM3U
 
-#EXTINF:-1 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢" tvg-name="Jalsha Bangla BD" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png" provider="fb:M3U_World_4K",Jalsha Bangla BD
+#EXTINF:-1 tvg-name="Jalsha Bangla BD" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png" provider="fb:M3U_World_4K", group-title="Bangladesh", Jalsha Bangla BD
 https://dish.porosh.com.bd/hls/jalshabangla.m3u8#fb:M3U_World_4K
-#EXTINF:-1 group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢" tvg-name="BTV CTG" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png" provider="fb:M3U_World_4K",114.BTV CTG
+#EXTINF:-1 tvg-name="BTV CTG" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png" provider="fb:M3U_World_4K", group-title="Bangladesh", BTV CTG
 https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="BTV CTG" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png" group-title="Bangladesh", BTV CTG
+https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
+
+
+
 
 #EXTINF:-1 tvg-name="M3U World 4K" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png" provider="fb:M3U_World_4K",M3U World 4K
 https://m3uworld4k.paid4k.workers.dev/index.m3u8#fb:M3U_World_4K
